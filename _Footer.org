@@ -1,0 +1,5 @@
+Austin Website Links October 7th-10th:
+1. ESC Info/BEC and UBEC info http://thefancyvoyager.com/best-esc-for-quadcopters-and-multirotors/
+2. Why we should use Switching BEC/UBEC and not a Linear BEC https://oscarliang.com/what-is-esc-ubec-bec-quadcopter/
+3. Why we should mount ESC on the body and not the arms https://oscarliang.com/mounting-esc-arms-body-quadcopter/
+4. How to choose your multi rotor Motors/Props/ESC http://www.dronetrest.com/t/how-to-choose-your-multi-rotor-motors-props-esc/211
