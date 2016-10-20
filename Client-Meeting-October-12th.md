@@ -1,4 +1,5 @@
 Meeting notes October 12th
+
 What does stability count as? Straight line flight? Drift? Viablity of RTOS with Ubuntu. Likely and highly desired. Filthy casuals. Assumed RTOS would be ROS. Not many available for Beaglebone. QNX and Linux RT are options. Linux RT has better kernel scheduling systems that are better for real time. There exists a way to fiddle with kernels so that we don’t have to force real time. Hard real time is a bit of a misnomer in this project as what we need is for stability to be prioritized. 
 QNX full operating system built from scratch, is there a community to help with programming? Sort of, very much commercial enterprise level. Seems unlikely to be the one we choose based on budget and lack of transparency for designing and support. Linux RT is a much better option. Both are still formatted via SSH port.
 
