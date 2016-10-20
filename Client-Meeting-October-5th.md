@@ -1,4 +1,5 @@
 Meeting Notes:
+
     * Must fly in a stable manner 
         * Accelerometer and gyroscopes 
     * Hover in place 
